@@ -1,0 +1,10 @@
+# Normalize line endings on commit; keep shells LF even on Windows.
+* text=auto eol=lf
+
+*.sh text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
